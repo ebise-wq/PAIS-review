@@ -107,7 +107,7 @@ Everything printed in a session stays in it and is read again on every later ste
    `"findings": []`.
 2. Run `npm run build 2>&1 | tail -15` to confirm the frontmatter parses, the grade line
    matches the score, and the site still builds.
-3. Show the user the verdict, score, strengths and weaknesses before committing.
+3. Show the user the verdict, score, strengths and weaknesses when you hand the draft over.
 4. Fill in `read` from what you actually opened in this session, one line per thing, saying
    what it was and how you read it: the full text and where it came from, which figures you
    saw as images and which only from captions, which supplementary files, and every link you
@@ -118,10 +118,13 @@ Everything printed in a session stays in it and is read again on every later ste
    fixes) to the `.process.json` file, and checks the findings you wrote; fix anything it
    reports. The totals cover the whole session, so
    write one review per session. Commit the `.process.json` file with the review.
-6. Save it as a draft: add `draft: true` to the frontmatter. Commit and push only when the
-   user says so. A draft is not on the site; the user reads it in the site design at
-   `/admin/preview/<filename without .md>` and publishes it from the top of that page, which
-   is also where they set the human-input level. Give them that link after pushing.
+6. Save it as a draft: add `draft: true` to the frontmatter. Then commit and push it to
+   `main` straight away, without waiting to be asked, as `CLAUDE.md` describes: a commit
+   holding only the review's `.md` and `.process.json`, on top of the latest `main`, pushed
+   with `git push origin HEAD:main`. A draft is not on the site; the user reads it in the site
+   design at `/admin/preview/<filename without .md>` and publishes it from the top of that
+   page, which is also where they set the human-input level. Give them that link after
+   pushing.
 7. Do not set `humanInput` yourself: only the user knows how much they changed. If they tell
    you the level and ask you to publish directly, set `humanInput` to their answer and leave
    out `draft`.
