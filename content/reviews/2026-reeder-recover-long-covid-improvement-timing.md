@@ -20,14 +20,14 @@ read:
   - "Figures 1 to 3, viewed as images from PubMed Central"
   - "Tables 1 and 2, read as text from the XML"
   - "Figures A1 to A3: captions only; the PDFs were behind a browser check"
-  - "Supplementary file (Figures S1 to S6, Tables S1 to S3): not opened, behind the same browser check"
+  - "Supplement (Figures S1 to S6, Tables S1 to S3), the publisher's PDF supplied by the editor: text read, and Figures S3 to S6 viewed as images"
   - "Abstract of the published version, from Europe PMC (PMID 42970801)"
   - "Crossref metadata for the DOI: https://api.crossref.org/works/10.7326/ANNALS-25-05275"
   - "Cited protocol paper, Horwitz 2023, full text from PubMed Central: https://doi.org/10.1371/journal.pone.0286297"
   - "Cited index paper, Geng 2025 (JAMA), abstract and front matter only from PubMed Central: https://doi.org/10.1001/jama.2024.24184"
 score: 6
 verdict: "A large, carefully analysed cohort shows symptom scores often fall in the years after long COVID at one year, but without a comparison group or any check on relapse it cannot say how much of the 'half improve' figure is lasting recovery rather than normal ups and downs."
-confidence: "moderate"
+confidence: "high"
 importance: "high"
 strengths:
   - "Large prospective cohort, visits every 3 months"
@@ -99,7 +99,7 @@ The requirement for two visits in a row is a good choice. It filters out some on
 
 **Regression to the mean and fluctuation.** This is the main problem. People were selected because their score was high at one visit. Symptom scores vary from visit to visit. Some people who were above 11 on the day would have been below it on a different day. When they are measured again, they will tend to score lower, even if nothing changed in their illness.
 
-Figure 2 shows signs of this. At 18 months, the first visit at which the primary outcome can be met (below 11 at 15 and at 18 months), about 22% had already met it. In panel B, about 18% had halved their score and reported good quality of life at 15 months, the very first follow-up visit, 3 months after entry. In a group defined as having a chronic illness at one year, this early jump is what visit-to-visit fluctuation plus selection on a high score would produce. True recovery may account for part of it. The data do not show how much.
+Figure 2 shows signs of this. At 18 months, the first visit at which the primary outcome can be met (below 11 at 15 and at 18 months), about 22% had already met it. In panel B, about 18% had halved their score and reported good quality of life at 15 months, the very first follow-up visit, 3 months after entry. In a group defined as having a chronic illness at one year, this early jump is what visit-to-visit fluctuation plus selection on a high score would produce. The same jump appears in the 18- and 24-month cohorts (Figure S4): about 19% and 18% meet the primary outcome at the first possible visit, and about 14% and 13% meet the 50% reduction outcome at the first follow-up visit. A jump that recurs at the start of every cohort, whenever it starts, fits an effect of how people were selected better than a burst of recovery that happens to fall 3 to 6 months after each entry point. True recovery may account for part of it. The data do not show how much.
 
 The paper discusses fluctuation, but only in the direction that would make its estimates too low:
 
@@ -111,6 +111,8 @@ That is true for people whose score happened to be below 11 at 12 months: they w
 
 Administrative censoring also means the later parts of the curve rest more on people infected earlier. The adjusted analysis finds that people infected before Omicron improved less (35.9% by 36 months, against 48.3% for Omicron). So the 36-month figure leans on the group that improved less. This probably pulls the overall estimate down a little.
 
+**Reinfection before the start.** Excluding people reinfected between first infection and the starting visit leaves the curves almost unchanged (Figures S5 and S6). That result is reassuring.
+
 **Author bias.** The authors are RECOVER investigators. Several disclose ties to drug companies, such as consulting fees from Gilead, AstraZeneca or BioVie, but none has an obvious stake in a natural-history result. Patient representatives were co-authors and part of the writing committee. The paper's conclusion points two ways, towards "natural recovery" and towards "the urgent need for placebo-controlled therapeutic intervention trials". I see no sign of a preferred answer, apart from the one-sided limitation above.
 
 ## Statistical and methodological issues
@@ -119,11 +121,12 @@ The core methods are sound and well chosen. Kaplan–Meier curves with log-log c
 
 Some points weaken the analysis:
 
-- **No adjustment for starting score.** The adjusted model includes age, sex, subtype, wave, hospitalisation, vaccination, reinfection, cardiovascular disease, diabetes, obesity and rural residence. It does not include the LCRI at the starting visit. For the primary outcome and for LCRI of 0, people who start higher have further to fall. Subtypes are ordered by how many symptoms they have, so subtype 5 (multisystem) probably starts with the highest scores. The paper does not report starting LCRI by subtype. Part of the subtype gradient could come from distance to the threshold, not a different prognosis. The paper says the same patterns appear for the 50% reduction outcome (Figure A2, Table S1), which does not depend on distance to the threshold. That supports a real difference, but I could not see those results.
+- **No adjustment for starting score.** The adjusted model includes age, sex, subtype, wave, hospitalisation, vaccination, reinfection, cardiovascular disease, diabetes, obesity and rural residence. It does not include the LCRI at the starting visit. For the primary outcome and for LCRI of 0, people who start higher have further to fall. Subtypes are ordered by how many symptoms they have, so subtype 5 (multisystem) probably starts with the highest scores. The paper does not report starting LCRI by subtype. Part of the subtype gradient could come from distance to the threshold, not a different prognosis. Table S1 helps here. On the 50% reduction outcome, which does not depend on distance to the threshold, subtype 5 still does worst: 37.8% by 36 months, against 62.9% for subtype 1. But the gap is 25 percentage points rather than the 41 on the primary outcome (18.6% against 59.6%), and the adjusted hazard ratio for subtype 5 against subtype 1 is 0.47 rather than 0.20 (Table S3). So the multisystem subtype really does improve less, but the primary outcome exaggerates by how much. The paper's statement that "similar patterns" hold across all outcomes is also only partly true: on the 50% outcome, subtype 2 does slightly better than subtype 1 (66.3% against 62.9%), and on the LCRI-of-0 outcome the wave difference almost disappears (25.2% Omicron against 22.9% pre-Omicron, Table S2).
 - **Imputation and thresholds.** Missing LCRI values were imputed as continuous numbers and then turned into events. Imputed values near 11 can cross the line by chance. With 11–13% of visits imputed, some events will rest on imputed visits. The paper does not say how many.
 - **Reinfection during follow-up.** The paper excludes reinfection near the starting visit and runs a sensitivity analysis without people reinfected before the starting visit. It does not address reinfections after the start, which could delay improvement or cause relapse.
 - **Treatments.** The paper notes that treatment use during follow-up was not examined.
-- **Overlapping cohorts.** The 18- and 24-month cohorts share many people with the 12-month cohort. The abstract says the timing of improvement was "similar" in them. The discussion says this overlap "may explain why the prospective probability of improving is similar across the three cohorts." That is a fair caveat, but it means the similarity is partly built in and is weaker evidence than the abstract suggests. I could not see Figures S3 and S4, which show the overlap and the curves.
+- **The later cohorts.** The abstract says that among people with likely LC at 18 and 24 months, "relative timing of subsequent symptom improvement was similar." That holds for the 18-month cohort: 34.1% met the primary outcome within 12 months of the start and 47.4% within 24 months, against 36.2% and 50.1% in the 12-month cohort. It does not hold well for the 24-month cohort: 27.1% and 38.8% (Figure S4). That is about a quarter lower. The results section calls this "generally slightly smaller". The 24-month cohort has more people infected before Omicron (52%, against 21% in the 12-month cohort), and they improve less, so the difference may partly reflect that. But the plain reading is that the longer people have had likely LC, the lower their chance of improving, and the abstract does not say so.
+- **Overlap between cohorts.** The discussion suggests that overlap "may explain why the prospective probability of improving is similar across the three cohorts." The overlap is real but partial (Figure S3). Of the 1,283 people in the 18-month cohort, 488 (38%) are also in the 12-month cohort. Of the 1,488 in the 24-month cohort, 454 (31%) are. The figure's caption has the single-cohort counts in the wrong order: the bars show 387 people only in the 12-month cohort and 721 only in the 24-month cohort, not the other way round.
 
 ## Interpretation and spin
 
@@ -135,13 +138,17 @@ The results section describes the numbers accurately. The problem is the wording
 
 The discussion is more careful: "about half improved within the following two years" and "had no LCRI symptoms". Those phrasings are fair. The abstract is what will be quoted.
 
+The abstract also calls the timing of improvement "similar" in the 18- and 24-month cohorts. For the 24-month cohort it was about a quarter lower (see above). For a patient who has been ill for two years, that difference matters.
+
 The second half of the conclusion, that natural improvement makes "placebo-controlled therapeutic intervention trials" necessary, is well supported. If anything, the regression-to-the-mean problem makes the point stronger. An uncontrolled trial that enrols people on a high score will see improvement whatever the treatment.
 
 ## What this demonstrates
 
 In a large US cohort of people with a high symptom score one year after COVID, scores tend to fall over the next two to three years. By the Kaplan–Meier estimate, about 36% have two visits in a row below the threshold by 24 months after infection and about 50% by 36 months. About 27% have a visit with none of the 11 index symptoms by 36 months.
 
-The outlook differs a lot by symptom pattern. By 36 months, the adjusted estimate for the primary outcome was 59.6% in subtype 1 (smell or taste change most prominent) and 18.6% in subtype 5 (multisystem symptoms). For readers interested in the PEM- and fatigue-heavy form of long COVID that overlaps with ME/CFS, the subtype 5 figure is likely more relevant than the headline average, though the paper does not report ME/CFS status, so this cannot be checked.
+The outlook differs a lot by symptom pattern. By 36 months, the adjusted estimate for the primary outcome was 59.6% in subtype 1 (smell or taste change most prominent) and 18.6% in subtype 5 (multisystem symptoms). Part of that gap comes from how the primary outcome works. On the 50% reduction outcome the figures are 62.9% and 37.8% (Table S1). The multisystem subtype still improves least on every outcome. For readers interested in the PEM- and fatigue-heavy form of long COVID that overlaps with ME/CFS, the subtype 5 figures are likely more relevant than the headline average, though the paper does not report ME/CFS status, so this cannot be checked.
+
+The chance of improvement also looks lower the longer people have been ill. In the cohort with likely LC at 24 months, 38.8% met the primary outcome within the next two years, against 50.1% in the 12-month cohort.
 
 What it does not show:
 
@@ -161,28 +168,28 @@ What it does not show:
 
 ## Recommendations
 
-**For patients and clinicians.** The paper gives a rough answer to a real question. Many people with high symptom scores at one year score lower later. But "half improve" is not "half recover". The figure includes people who dipped just below a line, and the paper does not show whether the improvement lasted. For people with the multisystem pattern, the estimate is closer to one in five by three years after infection, and the true figure for lasting recovery may be lower.
+**For patients and clinicians.** The paper gives a rough answer to a real question. Many people with high symptom scores at one year score lower later. But "half improve" is not "half recover". The figure includes people who dipped just below a line, and the paper does not show whether the improvement lasted. For people with the multisystem pattern, the estimate is about one in five by three years after infection on the main outcome, and about two in five on the 50% reduction outcome. The true figure for lasting recovery may be lower. For people who are still ill at two years, the figures are lower than the headline.
 
 **For trialists.** The main lesson stands: trials in long COVID need concurrent controls. The early jump in Figure 2 also suggests requiring symptoms at two or more visits before enrolment, to cut the improvement that comes from selection on a high score.
 
-**For the authors.** Report the analyses listed above, especially the uninfected benchmark and relapse after improvement. Tone down "meaningful" and "complete remission" in the abstract.
+**For the authors.** Report the analyses listed above, especially the uninfected benchmark and relapse after improvement. Tone down "meaningful" and "complete remission" in the abstract, and say there that the 24-month cohort improved less. Correct the caption of Figure S3.
 
 ## Final assessment
 
 This is a well-executed descriptive analysis from a large prospective cohort, with methods suited to the question and an unusually clear treatment of collider bias. The numbers are reported accurately and the confidence intervals are tight. The conclusion that trials need placebo controls follows directly from the data.
 
-The main claim, as worded in the abstract, is weaker than stated. Three problems compound each other. Entry on a single high score, with no comparison group, means some of the measured improvement is regression to the mean, and the early jump in Figure 2 suggests that share is not small. The outcomes are first crossings of short conditions, with no check on relapse in an illness the paper itself calls relapsing and remitting. And the primary outcome is a threshold that some people met with a one- or two-point change. The paper names only the version of the fluctuation problem that would make its estimates too low.
+The main claim, as worded in the abstract, is weaker than stated. Three problems compound each other. Entry on a single high score, with no comparison group, means some of the measured improvement is regression to the mean, and the early jump in Figure 2 suggests that share is not small. The outcomes are first crossings of short conditions, with no check on relapse in an illness the paper itself calls relapsing and remitting. And the primary outcome is a threshold that some people met with a one- or two-point change. The paper names only the version of the fluctuation problem that would make its estimates too low. The supplement adds two smaller points: the subtype gradient is partly an effect of the threshold, and the 24-month cohort improved less than the abstract's "similar" suggests.
 
-What prevents a higher score: no way to separate true improvement from fluctuation and selection, no data on durability, and abstract wording ("meaningful", "complete remission") that goes beyond what was measured. What prevents a lower score: the design is the right one for the question, the cohort is large and followed prospectively, the statistics are sound, the subgroup findings are reported as descriptive rather than causal, and the main practical conclusion is correct. The descriptive numbers themselves are not in doubt; their meaning is. That places it in the band for a real contribution whose main claim is weaker than stated.
+What prevents a higher score: no way to separate true improvement from fluctuation and selection, no data on durability, and abstract wording ("meaningful", "complete remission") that goes beyond what was measured. What prevents a lower score: the design is the right one for the question, the cohort is large and followed prospectively, the statistics are sound, the results hold when people reinfected before the start are left out, the subgroup findings are reported as descriptive rather than causal, and the main practical conclusion is correct. The descriptive numbers themselves are not in doubt; their meaning is. That places it in the band for a real contribution whose main claim is weaker than stated.
 
-I read the NIH author manuscript, not the version of record. I could not open the supplement (Figures S1–S6, Tables S1–S3) or Figures A1–A3, so the 18- and 24-month cohort curves, the sensitivity analyses, the full model and the symptom frequencies by subtype are unchecked.
+I read the NIH author manuscript, not the version of record, and the publisher's supplement. I could not open Figures A1–A3; the figures behind A2 and A3 are in Tables S1 and S2, but the symptom frequencies by subtype in Figure A1 are unchecked.
 
 ## Executive summary
 
-This study followed 1,019 people in RECOVER-Adult, a large US cohort, who had a high score on a long COVID symptom index one year after their first COVID infection. It asked how many fell below the long COVID threshold, and when. About 36% had two visits in a row below it by two years after infection, and about 50% by three years. About 27% had a visit with none of the index's 11 symptoms by three years. People with a multisystem symptom pattern fared much worse: about 19% met the main outcome by three years, against about 60% of those whose main symptom was a change in smell or taste.
+This study followed 1,019 people in RECOVER-Adult, a large US cohort, who had a high score on a long COVID symptom index one year after their first COVID infection. It asked how many fell below the long COVID threshold, and when. About 36% had two visits in a row below it by two years after infection, and about 50% by three years. About 27% had a visit with none of the index's 11 symptoms by three years. People with a multisystem symptom pattern fared much worse: about 19% met the main outcome by three years, against about 60% of those whose main symptom was a change in smell or taste. On a measure that counts halving the score, the gap was smaller, 38% against 63%, but still large. People who still had likely long COVID at two years improved less than those at one year: about 39% met the main outcome over the next two years, against 50%.
 
 The methods are sound and the numbers are reported accurately. The authors are careful not to claim causes. Their point that treatment trials need placebo groups is well supported.
 
-But the headline overstates what was measured. People entered the study because their score was high at one visit. Scores go up and down, so some fall later without any real change in the illness. This is called regression to the mean. The steep early rise in the improvement curves fits that. There was no comparison group to measure it. The study also counts only the first time someone met an improvement condition. It does not say how many got worse again. For a quarter of the cohort, "improvement" could mean a drop of one or two points. The abstract calls this "meaningful" and calls a single symptom-free visit "complete remission", which the data do not show. There is no information on ME/CFS status or daily function.
+But the headline overstates what was measured. People entered the study because their score was high at one visit. Scores go up and down, so some fall later without any real change in the illness. This is called regression to the mean. The steep early rise in the improvement curves fits that. There was no comparison group to measure it. The study also counts only the first time someone met an improvement condition. It does not say how many got worse again. For a quarter of the cohort, "improvement" could mean a drop of one or two points. The abstract calls this "meaningful" and calls a single symptom-free visit "complete remission", which the data do not show. It also calls the outlook at two years "similar" to the outlook at one year, when it was about a quarter lower. There is no information on ME/CFS status or daily function.
 
 Grade: 6 / 10.
