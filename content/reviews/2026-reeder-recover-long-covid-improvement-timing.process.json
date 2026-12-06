@@ -14,6 +14,19 @@
         "issue": "The paper's competing-interests section lists several industry relationships, which the review did not mention. None is clearly a stake in this result, but a reader could take the sentence as saying there are none.",
         "source": "Michael J. Peluso reports ... a relationship with Gilead Sciences, AstraZeneca, Apellis Pharmaceuticals, BioNTech,and BioVie that includes: consulting fees",
         "outcome": "fixed"
+      },
+      {
+        "severity": "minor",
+        "claim": "with no check on relapse in an illness the paper itself calls relapsing and remitting.",
+        "issue": "Second fact check, after the supplement was added. The paper only quotes the National Academies definition, which lists three patterns; it does not itself call long COVID relapsing and remitting.",
+        "source": "present for at least 3 months as a continuous, relapsing and remitting, or progressive disease state",
+        "outcome": "fixed"
+      },
+      {
+        "severity": "minor",
+        "claim": "The numbers are reported accurately and the confidence intervals are tight.",
+        "issue": "Second fact check. Inconsistent with the review's own note that the Figure S3 caption has the single-cohort counts in the wrong order; the Figure S4 note also cites Figure 2 for figures that are in Figure S4.",
+        "outcome": "fixed"
       }
     ]
   },
@@ -49,7 +62,7 @@
   "changes": [
     {
       "date": "2026-12-06",
-      "summary": "Read the supplement, which the editor supplied. Added what it shows: the early jump in improvement recurs in the 18- and 24-month cohorts; the multisystem subtype's gap is smaller on the 50% reduction outcome; the 24-month cohort improved about a quarter less, which the abstract calls similar; cohort overlap is partial and the overlap figure's caption is mislabelled; the reinfection sensitivity analyses match the main results. Confidence raised from moderate to high. Grade unchanged."
+      "summary": "Read the supplement, which the editor supplied. Added what it shows: the early jump in improvement recurs in the 18- and 24-month cohorts; the multisystem subtype's gap is smaller on the 50% reduction outcome; the 24-month cohort improved about a quarter less, which the abstract calls similar; cohort overlap is partial and the overlap figure's caption is mislabelled; the reinfection sensitivity analyses match the main results. Confidence raised from moderate to high. Grade unchanged. A second fact check found two minor problems, both fixed; the review now also notes that the numbers at risk at each cohort's start are lower than the cohort sizes, unexplained."
     }
   ]
 }
