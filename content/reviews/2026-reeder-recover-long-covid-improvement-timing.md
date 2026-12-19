@@ -14,7 +14,6 @@ reviewedOn: 2026-12-06
 guideVersion: "0.10.1"
 model: "claude-opus-5-5"
 effort: "high"
-draft: true
 read:
   - "Full text: NIH author manuscript from PubMed Central (PMC13822315), as XML from NCBI E-utilities; the publisher's page, PDF and XML returned 403"
   - "Figures 1 to 3, viewed as images from PubMed Central"
@@ -43,6 +42,7 @@ guideNotes:
   - "Cohorts selected on a single high symptom score: check for regression to the mean, such as a large share 'improving' at the first follow-up visit"
   - "Recovery estimates from time to first improvement: check whether relapse afterwards is reported"
   - "Threshold-crossing outcomes: check how far above the threshold people started, and whether baseline score is adjusted for"
+humanInput: none
 ---
 
 ## Study design
