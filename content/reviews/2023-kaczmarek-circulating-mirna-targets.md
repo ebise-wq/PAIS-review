@@ -10,7 +10,6 @@ studyType: "Computational re-analysis of 56 blood microRNAs pooled from four pub
 topics: ["genetics", "heart-circulation", "muscle-metabolism", "viral-persistence"]
 kind: paper
 reviewedOn: 2026-12-22
-draft: true
 guideVersion: "0.10.1"
 model: "claude-opus-5-6"
 effort: "medium"
@@ -42,6 +41,7 @@ weaknesses:
 guideNotes:
   - "Target and pathway enrichment: check that the random comparison sets match on how well studied the molecules are, not only on how many there are"
   - "Pooling hits across studies: check whether some source studies pre-selected their candidates for a pathway, because that pathway then returns as a finding"
+humanInput: minor
 ---
 
 ## Study design
