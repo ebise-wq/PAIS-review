@@ -94,14 +94,14 @@ The author declares no funding and no competing interests.
 
 This can be checked with the author's public data, plus publication counts from Europe PMC (a literature database) and link data from STRING. The numbers below are this review's calculations, not the paper's. The median miRNA in the database has 94 known targets. The median raised ME/CFS miRNA has 214. The gap in attention is larger: the median name in the database appears in 3 paper titles or abstracts from before 2020, against 234 for the raised ME/CFS miRNAs.
 
-For the re-run, each of the 56 miRNAs was swapped at random for one of the 20 most similar others, and this was repeated 4,000 times.
+For the re-run, each of the 56 miRNAs was swapped at random for one of the 20 most similar others, and this was repeated 4,000 times. In the table, "mean" is the average result of the random sets, and p is the share of random sets that scored at least as high as the ME/CFS set. A small p means the ME/CFS set stands out; a large p means it looks like any similar set.
 
 | Random sets matched on | Convergence score (ME/CFS: 561) | Links between top genes (ME/CFS: about 300) |
 |---|---|---|
 | Nothing but set size, as in the paper | mean 377, p = 0.002 | mean 62, p < 0.001 |
 | Number of known targets | mean 581, p = 0.70 | mean 64, p < 0.001 |
 | Known targets and publications | mean 562 to 585, p = 0.52 to 0.74 | mean 185 to 203, p = 0.03 to 0.07 |
-| The same, without Blauensteiner's five | p = 0.75 to 0.80 | p = 0.72 to 0.79 |
+| The same, without Blauensteiner's five (ME/CFS: 449 and about 110) | mean 470 to 473, p = 0.75 to 0.80 | mean 142 to 151, p = 0.72 to 0.79 |
 
 The links are counted at 0.4, the lowest STRING threshold the paper used. At the stricter thresholds of 0.7 and 0.9, the third row gives p = 0.02 to 0.05 and the last row p = 0.47 to 0.67. The ranges come from two ways of defining "most similar".
 
